@@ -1,1 +1,1 @@
-- Fix https://github.com/superfluke/enderoni/issues/19 by merging this pull request https://github.com/superfluke/enderoni/pull/21
+- Fix [#19](https://github.com/superfluke/enderoni/issues/19) by merging this pull request [#21](https://github.com/superfluke/enderoni/pull/21)
