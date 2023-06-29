@@ -3,4 +3,4 @@
 
 [From the fork]
 
-- Fix Cascading worldgen in Growth biome[in dev]
+- Fix Cascading worldgen in EnderCanopy structures(but some remain)
