@@ -1,6 +1,6 @@
-[From the official]
+[Issue reported from the official repo]
 - Fix [#19](https://github.com/superfluke/enderoni/issues/19) by merging this pull request [#21](https://github.com/superfluke/enderoni/pull/21)
 
-[From the fork]
+[Issue reported from the fork repo]
 
 - Fix Cascading worldgen in EnderCanopy structures(but some remain)
