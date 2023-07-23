@@ -2,6 +2,7 @@
 
 - Fix [#19](https://github.com/superfluke/enderoni/issues/19) by merging this pull request [#21](https://github.com/superfluke/enderoni/pull/21)
 - Fix [#18](https://github.com/superfluke/enderoni/issues/18) 
+- Fix [#16](https://github.com/superfluke/enderoni/issues/16) 
 
 [Issue reported/fixed from the fork repo]
 
