@@ -12,4 +12,6 @@ Add a BoneMeal for EndGrass
 
 Add a creative tab for the mod
 
+Add frequency configuration for valcanos
+
 
